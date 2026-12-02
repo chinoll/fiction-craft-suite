@@ -1,0 +1,11 @@
+{
+  "name": "fiction-craft-suite",
+  "displayName": "中文小说反套路构思与四维去AI味写作套件",
+  "version": "2.0.0",
+  "description": "面向中文同人、轻小说、网文与写实小说的四维正交检测与闭环创作套件：集成零LLM静态门控V4、句群有效信息量Beat V2（抓SPIN/CRAMMED）、粗粒度描写机理Craft V2（抓OVER_STAGED道具堆砌）、全篇剧情张力Tension V2方案A（抓L1-L4伪张力并锚定P1-P6正峰），联动多轮反套路创意进化与局部手术改稿。",
+  "suggestedPrompts": [
+    "帮我想一个反套路高张力小说脑洞，先向我确认作品/CP、世界观和 OOC 档位",
+    "按四维去AI味闭环流程帮我起草一篇 2500 字中文短篇，并跑 four_pillar_gate 验收打磨",
+    "用四维正交检测器（静态门控V4 + 有效信息量 + 描写机理 + 全篇剧情张力方案A）审计这篇草稿"
+  ]
+}
