@@ -1,11 +1,17 @@
 {
   "name": "fiction-craft-suite",
-  "displayName": "中文小说反套路构思与四维去AI味写作套件",
-  "version": "2.0.0",
-  "description": "面向中文同人、轻小说、网文与写实小说的四维正交检测与闭环创作套件：集成零LLM静态门控V4、句群有效信息量Beat V2（抓SPIN/CRAMMED）、粗粒度描写机理Craft V2（抓OVER_STAGED道具堆砌）、全篇剧情张力Tension V2方案A（抓L1-L4伪张力并锚定P1-P6正峰），联动多轮反套路创意进化与局部手术改稿。",
+  "displayName": "中文小说母语质感写作与反套路套件",
+  "version": "2.4.3",
+  "description": "面向中文百合同人、轻小说、网文与写实小说的实证母语质感创作与四维盲测审计套件：集成 1,070 篇通用人类语料与 997 篇百合同人统计基线、分体裁写作与贴贴微观导演指南、5 轴脱壳基因发散构思及零暗示四维诊断脚本。",
+  "author": {
+    "name": "chinoll",
+    "url": "https://github.com/chinoll"
+  },
+  "homepage": "https://github.com/chinoll/fiction-craft-suite",
+  "repository": "https://github.com/chinoll/fiction-craft-suite",
   "suggestedPrompts": [
-    "帮我想一个反套路高张力小说脑洞，先向我确认作品/CP、世界观和 OOC 档位",
-    "按四维去AI味闭环流程帮我起草一篇 2500 字中文短篇，并跑 four_pillar_gate 验收打磨",
-    "用四维正交检测器（静态门控V4 + 有效信息量 + 描写机理 + 全篇剧情张力方案A）审计这篇草稿"
+    "请使用 humanlike-fiction-draft 技能，结合我附上的正面参考小说文风起草第 1 章",
+    "请使用 creative-idea-divergent 帮我想一个反套路纯百小说脑洞，先确认 CP 与 OOC 档位",
+    "请使用 narrative-plot-audit 与 fiction-paragraph-diagnose 对这篇草稿做盲测诊断"
   ]
 }

@@ -30,9 +30,9 @@ description: >-
 ## 二、 核心四步标准执行协议
 
 ### Step 1：无损按句编号脱敏预处理（100% 保留原文正文一字不改）
-运行确定性零 LLM 脚本剥离非正文元数据（标题栏/作者/热度/提示词头），输出按句编号的 `[S001]..[SNNN]` 文件：
+运行确定性零 LLM 脚本剥离非正文元数据（标题栏/作者/热度/提示词头），输出按句编号的 `[S001]..[SNNN]` 文件（下方 `<skill_dir>` 指本 `SKILL.md` 所在目录）：
 ```bash
-python <skill_dir>/../fiction-paragraph-diagnose/scripts/score_info_beat_v2.py \
+python "<skill_dir>/../fiction-paragraph-diagnose/scripts/score_info_beat_v2.py" \
   --prep <raw_story.md> \
   --out-numbered <work_dir>/doc_01.txt
 ```
@@ -62,7 +62,7 @@ python <skill_dir>/../fiction-paragraph-diagnose/scripts/score_info_beat_v2.py \
 ### Step 3：确定性零 LLM 方案 A 数值映射（`0~100` 分档阶梯分 + 不变量强校验）
 运行 `scripts/score_plot_tension_v2.py` 自动校验 5 条数学不变量并输出方案 A 最终得分与诊断码：
 ```bash
-python <skill_dir>/scripts/score_plot_tension_v2.py \
+python "<skill_dir>/scripts/score_plot_tension_v2.py" \
   --score-json <work_dir>/tension_ann.json
 ```
 

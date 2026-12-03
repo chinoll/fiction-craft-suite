@@ -76,9 +76,9 @@ description: >-
 ### Phase 2：5 轴基因抽签 + 4 路正交隔离发散
 
 #### Step 2.1：运行零 LLM 纯 Python 抽签脚本
-调用 `evolve_seeds.py` 从 `references/seed_pool.json`（跨四体裁真实人类脱壳基因池）生成 **4 组互不重叠的跨作品正交配方**（`R1` 冷门原生 #1、`R2` 完全不重叠原生 #2、`R3` R1×R2 交叉子代、`R4` 变异算子子代）：
+调用 `scripts/evolve_seeds.py` 从 `references/seed_pool.json`（跨四体裁真实人类脱壳基因池）生成 **4 组互不重叠的跨作品正交配方**（`R1` 冷门原生 #1、`R2` 完全不重叠原生 #2、`R3` R1×R2 交叉子代、`R4` 变异算子子代；下方 `<skill_dir>` 指本 `SKILL.md` 所在目录）：
 ```bash
-python <skill_dir>/scripts/evolve_seeds.py sample \
+python "<skill_dir>/scripts/evolve_seeds.py" sample \
   --world <modern|ancient|fantasy|scifi|hard_au> \
   --ooc <0|1|2|3> \
   --tone "<用户基调，逗号分隔>" \
@@ -161,7 +161,7 @@ python <skill_dir>/scripts/evolve_seeds.py sample \
 1. **直接拍板定稿**：选中 `R1 / R2 / R3 / R4` 中的某一个，进入 Checkpoint 3 展开为完整写作立项卡；
 2. **二代定向杂交进化（Breed）**：例如“想要 R1 的机制 `[B_xxx]` + R3 的关系 `[D_xxx]`，换掉空间和收尾再变异 3 个版本” → 主 Agent 立刻运行：
    ```bash
-   python <skill_dir>/scripts/evolve_seeds.py breed \
+   python "<skill_dir>/scripts/evolve_seeds.py" breed \
      --lock <用户点名保留的基因ID，如 B_004,D_012> \
      --world <world> --ooc <0|1|2|3> --tone "<tone>" --ban "<ban>" --count 3
    ```

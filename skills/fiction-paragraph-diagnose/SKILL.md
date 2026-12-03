@@ -23,9 +23,9 @@ description: >-
 ## 标准三步执行协议（严禁写手自评，强制隔离盲标！）
 
 ### Step 1：无损按句编号预处理（零 LLM，100% 保留原文正文一字不改）
-运行 `score_info_beat_v2.py --prep` 自动剥离文件头尾非正文元数据（如标题栏/热度栏），将纯正文切分为 `[S001]..[SNNN]` 原子句文件：
+运行 `scripts/score_info_beat_v2.py --prep` 自动剥离文件头尾非正文元数据（如标题栏/热度栏），将纯正文切分为 `[S001]..[SNNN]` 原子句文件（下方 `<skill_dir>` 指本 `SKILL.md` 所在目录）：
 ```bash
-python <skill_dir>/scripts/score_info_beat_v2.py \
+python "<skill_dir>/scripts/score_info_beat_v2.py" \
   --prep <raw_draft.md> \
   --out-numbered <work_dir>/numbered_sents.txt
 ```
@@ -44,11 +44,11 @@ python <skill_dir>/scripts/score_info_beat_v2.py \
 
 ### Step 3：确定性零 LLM 脚本计分与导出精确 `[Sxxx]` 手术处方
 ```bash
-python <skill_dir>/scripts/score_info_beat_v2.py \
+python "<skill_dir>/scripts/score_info_beat_v2.py" \
   --numbered <work_dir>/numbered_sents.txt \
   --ann <work_dir>/info_beats.json
 
-python <skill_dir>/scripts/score_desc_craft_v2.py \
+python "<skill_dir>/scripts/score_desc_craft_v2.py" \
   --numbered <work_dir>/numbered_sents.txt \
   --ann <work_dir>/desc_craft.json
 ```

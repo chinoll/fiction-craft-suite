@@ -11,7 +11,7 @@ description: >-
 
 # Seed Pool De-Skinning Distillation Skill（文章创意脱壳蒸馏入库）
 
-本 Skill 用于把任意一篇或多篇精彩作品（同人文、轻小说、网文、名著、电影/漫画梗概）里的核心脑洞，做**「彻底去名、去时代、去原作设定的脱壳蒸馏」**，拆解为可跨任意世界观复用的 5 轴抽象基因，并校验去重入库到：
+本 Skill 用于把任意一篇或多篇精彩作品（同人文、轻小说、网文、名著、电影/漫画梗概）里的核心脑洞，做**「彻底去名、去时代、去原作设定的脱壳蒸馏」**，拆解为可跨任意世界观复用的 5 轴抽象基因，并校验去重入库到（下方 `<skill_dir>` 指本 `SKILL.md` 所在目录）：
 `<skill_dir>/../creative-idea-divergent/references/seed_pool.json`。
 
 > **架构铁律（脚本绝不调用 LLM）**：
@@ -32,9 +32,9 @@ description: >-
 ### Step 3：确定性零 LLM 校验与去重入库
 把 Subagent 返回的纯 JSON 数组保存为临时文件（如 `new_genes.json`），直接运行纯 Python 脚本校验并聚类去重入库：
 ```bash
-python <skill_dir>/../creative-idea-divergent/scripts/evolve_seeds.py validate new_genes.json
-python <skill_dir>/../creative-idea-divergent/scripts/evolve_seeds.py add new_genes.json
-python <skill_dir>/../creative-idea-divergent/scripts/evolve_seeds.py stats
+python "<skill_dir>/../creative-idea-divergent/scripts/evolve_seeds.py" validate new_genes.json
+python "<skill_dir>/../creative-idea-divergent/scripts/evolve_seeds.py" add new_genes.json
+python "<skill_dir>/../creative-idea-divergent/scripts/evolve_seeds.py" stats
 ```
 - 若 `validate` 报错（例如 `abstract_core` 残留了“手机/微信/宗门/机甲”等具体时代词，或某个 `world_skins` 照抄了 `abstract_core`），直接按报错逐条改写后再 `add`。
 
