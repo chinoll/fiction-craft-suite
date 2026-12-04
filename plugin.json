@@ -1,8 +1,8 @@
 {
   "name": "fiction-craft-suite",
-  "displayName": "中文小说母语质感写作与反套路套件",
-  "version": "2.4.3",
-  "description": "面向中文百合同人、轻小说、网文与写实小说的实证母语质感创作与四维盲测审计套件：集成 1,070 篇通用人类语料与 997 篇百合同人统计基线、分体裁写作与贴贴微观导演指南、5 轴脱壳基因发散构思及零暗示四维诊断脚本。",
+  "displayName": "中文小说母语质感写作与长篇情节套件",
+  "version": "2.5.0",
+  "description": "面向中文百合同人、轻小说、网文与写实小说的实证母语质感创作、长篇连载大纲规划与四维盲测审计套件：集成 1,070 篇通用人类语料、997 篇百合同人与 131 章长篇连载实证基线，支持 0→1 反坍缩脑洞生成、1→N 章中点拆壳大纲与剧透隔离派单、分体裁母语写作及零暗示盲测脚本。",
   "author": {
     "name": "chinoll",
     "url": "https://github.com/chinoll"
@@ -10,8 +10,9 @@
   "homepage": "https://github.com/chinoll/fiction-craft-suite",
   "repository": "https://github.com/chinoll/fiction-craft-suite",
   "suggestedPrompts": [
-    "请使用 humanlike-fiction-draft 技能，结合我附上的正面参考小说文风起草第 1 章",
-    "请使用 creative-idea-divergent 帮我想一个反套路纯百小说脑洞，先确认 CP 与 OOC 档位",
+    "请使用 longform-plot-architect 帮我把下面这个 Idea（或第 1 章）规划成 10 章连载长篇大纲",
+    "请使用 humanlike-fiction-draft 技能，结合我附上的正面参考小说文风起草本章正文",
+    "请使用 creative-idea-divergent 帮我想一个反套路纯百核心脑洞（0→1 找点子）",
     "请使用 narrative-plot-audit 与 fiction-paragraph-diagnose 对这篇草稿做盲测诊断"
   ]
 }
